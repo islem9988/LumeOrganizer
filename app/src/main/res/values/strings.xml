@@ -1,0 +1,297 @@
+<resources>
+    <!-- App -->
+    <string name="app_name">Sirius</string>
+    <string name="app_title">Sirius</string>
+
+    <!-- Bottom Nav -->
+    <string name="home">Home</string>
+    <string name="tasks">Tasks</string>
+    <string name="projects">Projects</string>
+    <string name="ideas">Ideas</string>
+    <string name="calendar">Calendar</string>
+    <string name="analytics">Stats</string>
+    <string name="stats">Stats</string>
+    <string name="habits">Habits</string>
+    <string name="settings">Settings</string>
+
+    <!-- Home -->
+    <string name="greeting_morning">Good Morning</string>
+    <string name="greeting_afternoon">Good Afternoon</string>
+    <string name="greeting_evening">Good Evening</string>
+    <string name="greeting_night">Good Night</string>
+    <string name="home_tagline">Let\'s get things done!</string>
+    <string name="quick_habits">Habits</string>
+    <string name="quick_notes">Notes</string>
+    <string name="quick_focus">Focus</string>
+    <string name="overdue">Overdue</string>
+    <string name="today">Today</string>
+    <string name="upcoming">Upcoming</string>
+    <string name="stat_done">Done</string>
+    <string name="stat_pending">Pending</string>
+    <string name="stat_score">Score</string>
+
+    <!-- Tasks -->
+    <string name="add_task">Add Task</string>
+    <string name="edit_task">Edit Task</string>
+    <string name="task_title">Task Title</string>
+    <string name="task_description">Description</string>
+    <string name="due_date">Due Date</string>
+    <string name="priority">Priority</string>
+    <string name="no_tasks">No tasks yet</string>
+    <string name="all">All</string>
+
+    <!-- Projects -->
+    <string name="add_project">Add Project</string>
+    <string name="edit_project">Edit Project</string>
+    <string name="no_projects">No projects yet</string>
+    <string name="project_name">Name</string>
+
+    <!-- Ideas -->
+    <string name="add_idea">Add Idea</string>
+    <string name="edit_idea">Edit Idea</string>
+    <string name="no_ideas">No ideas yet</string>
+    <string name="idea_title">Idea Title</string>
+    <string name="favorite">Favorite</string>
+
+    <!-- Habits -->
+    <string name="add_habit">Add Habit</string>
+    <string name="edit_habit">Edit Habit</string>
+    <string name="no_habits">No habits yet</string>
+    <string name="habit_tagline">Start building good habits!</string>
+    <string name="habit_name">Habit Name</string>
+    <string name="day_streak">day streak</string>
+
+    <!-- Analytics -->
+    <string name="productivity_score">Productivity Score</string>
+    <string name="score">Score</string>
+    <string name="total">Total</string>
+    <string name="completed">Completed</string>
+    <string name="priority_distribution">Priority Distribution</string>
+    <string name="status_distribution">Status Distribution</string>
+    <string name="urgent">Urgent</string>
+    <string name="high">High</string>
+    <string name="medium">Medium</string>
+    <string name="low">Low</string>
+    <string name="not_started">Not Started</string>
+    <string name="in_progress">In Progress</string>
+    <string name="archived">Archived</string>
+
+    <!-- Settings -->
+    <string name="appearance">Appearance</string>
+    <string name="theme_mode">Theme Mode</string>
+    <string name="notifications">Notifications</string>
+    <string name="enable_notifications">Enable Notifications</string>
+    <string name="task_reminder">Task Reminders</string>
+    <string name="reminder_time">Reminder Time</string>
+    <string name="min_before">min before</string>
+    <string name="general">General</string>
+    <string name="language">Language</string>
+    <string name="features">Features</string>
+    <string name="focus_mode">Focus Mode</string>
+    <string name="pomodoro_timer">Pomodoro timer</string>
+    <string name="achievements">Achievements</string>
+    <string name="view_badges">View badges</string>
+    <string name="categories">Categories</string>
+    <string name="manage_categories">Manage categories</string>
+    <string name="data">Data</string>
+    <string name="export_json">Export JSON</string>
+    <string name="backup_data">Backup your data</string>
+    <string name="import_json">Import JSON</string>
+    <string name="restore_data">Restore data</string>
+    <string name="about">About</string>
+    <string name="version">Version</string>
+    <string name="made_by">Made by</string>
+    <string name="contact_us">Contact Us</string>
+    <string name="choose_theme">Choose Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_girl">Pink (Girl)</string>
+    <string name="theme_boy">Blue (Boy)</string>
+    <string name="lang_system">System Default</string>
+    <string name="lang_english">English</string>
+    <string name="lang_arabic">Arabic</string>
+    <string name="lang_french">French</string>
+
+    <!-- Pomodoro -->
+    <string name="focus_mode_title">Focus Mode</string>
+    <string name="sessions">Sessions</string>
+    <string name="focus_time">Focus Time</string>
+
+    <!-- Calendar -->
+    <string name="tasks_for">Tasks for</string>
+    <string name="no_tasks_for_date">No tasks for this date</string>
+    <string name="day_sun">Sun</string>
+    <string name="day_mon">Mon</string>
+    <string name="day_tue">Tue</string>
+    <string name="day_wed">Wed</string>
+    <string name="day_thu">Thu</string>
+    <string name="day_fri">Fri</string>
+    <string name="day_sat">Sat</string>
+
+    <!-- Categories -->
+    <string name="add_category">Add Category</string>
+    <string name="edit_category">Edit Category</string>
+    <string name="category_name">Category Name</string>
+    <string name="color">Color</string>
+    <string name="task_count">task</string>
+    <string name="tasks_count">tasks</string>
+    <string name="no_categories_yet">No categories yet</string>
+
+    <!-- Notes -->
+    <string name="notes_chat">Notes</string>
+    <string name="notes_empty">Your notes will appear here</string>
+    <string name="type_note">Type a note...</string>
+    <string name="attach_image">Attach Image</string>
+    <string name="set_pin">Set PIN</string>
+    <string name="enter_pin">Enter PIN</string>
+    <string name="confirm_pin">Confirm PIN</string>
+    <string name="pin_set_success">PIN set successfully</string>
+    <string name="pin_removed">PIN removed</string>
+    <string name="pin_wrong">Incorrect PIN</string>
+    <string name="pin_mismatch">PINs do not match</string>
+    <string name="remove_pin">Remove PIN</string>
+    <string name="notes_locked">Notes are locked</string>
+    <string name="unlock_notes">Tap to unlock</string>
+
+    <!-- Search -->
+    <string name="search_hint">Search tasks, projects, ideas...</string>
+    <string name="type_to_search">Type to search...</string>
+    <string name="no_results">No results</string>
+
+    <!-- Achievements -->
+    <string name="achievements_title">Achievements</string>
+    <string name="unlocked">Unlocked</string>
+    <string name="locked">Locked</string>
+
+    <!-- Common -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="back">Back</string>
+    <string name="confirm">Confirm</string>
+    <string name="name">Name</string>
+    <string name="description">Description</string>
+    <string name="status">Status</string>
+    <string name="category">Category</string>
+    <string name="options">Options</string>
+    <string name="delete_confirmation">Are you sure you want to delete this?</string>
+    <string name="data_exported">Data exported successfully</string>
+    <string name="data_imported">Data imported successfully</string>
+    <string name="export_failed">Export failed</string>
+    <string name="import_failed">Import failed</string>
+    <string name="send_email">Send email</string>
+
+    <!-- Calendar Navigation -->
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+
+    <!-- Appointments -->
+    <string name="appointments">Appointments</string>
+    <string name="add_appointment">Add Appointment</string>
+    <string name="edit_appointment">Edit Appointment</string>
+    <string name="appointment_title">Title</string>
+    <string name="appointment_date">Date</string>
+    <string name="appointment_time">Time</string>
+    <string name="appointment_location">Location</string>
+    <string name="appointment_with">With</string>
+    <string name="appointment_notes">Notes</string>
+    <string name="no_appointments">No appointments yet</string>
+
+    <!-- Nature Sounds -->
+    <string name="nature_sounds">Nature Sounds</string>
+    <string name="relax_sounds">Relaxing sounds</string>
+    <string name="sound_rain">Rain</string>
+    <string name="sound_ocean">Ocean Waves</string>
+    <string name="sound_forest">Forest</string>
+    <string name="sound_birds">Birds</string>
+    <string name="sound_thunder">Thunder</string>
+    <string name="sound_wind">Wind</string>
+    <string name="sound_fire">Campfire</string>
+    <string name="sound_stream">Stream</string>
+    <string name="volume">Volume</string>
+
+    <!-- Backgrounds -->
+    <string name="backgrounds">Backgrounds</string>
+    <string name="choose_background">Choose Background</string>
+    <string name="no_background">None</string>
+    <string name="bg_gradient">Gradient</string>
+    <string name="bg_solid">Solid</string>
+    <string name="bg_pattern">Pattern</string>
+
+    <!-- Task Time Filter -->
+    <string name="time_morning">Morning</string>
+    <string name="time_afternoon">Afternoon</string>
+    <string name="time_evening">Evening</string>
+    <string name="time_night">Night</string>
+    <string name="filter_by_time">Filter by Time</string>
+    <string name="task_time">Time</string>
+    <string name="set_reminder">Set Reminder</string>
+    <string name="no_time">No Time</string>
+    <string name="pick_time">Pick Time</string>
+    <string name="specific_time">Specific Time</string>
+
+    <!-- Permissions -->
+    <string name="permission_notification_title">Enable Notifications</string>
+    <string name="permission_notification_desc">Allow notifications to receive task reminders and stay on track</string>
+    <string name="permission_alarm_title">Allow Exact Alarms</string>
+    <string name="permission_alarm_desc">This app needs permission to schedule exact alarms for task reminders</string>
+    <string name="grant_permission">Grant</string>
+
+    <!-- Pomodoro Specific -->
+    <string name="work">Work</string>
+    <string name="short_break">Short Break</string>
+    <string name="long_break">Long Break</string>
+    <string name="sessions_count">Sessions</string>
+    <string name="focus_time_total">Focus Time</string>
+
+    <!-- Ideas Specific -->
+    <string name="new_ideas">New Ideas</string>
+    <string name="other_ideas">Other Ideas</string>
+    <string name="idea_status">Status</string>
+    <string name="status_new">New</string>
+    <string name="status_researching">Researching</string>
+    <string name="status_planning">Planning</string>
+    <string name="status_implemented">Implemented</string>
+    <string name="status_discarded">Discarded</string>
+
+    <!-- Achievements Specific -->
+    <string name="unlocked_count">Unlocked</string>
+    <string name="locked_count">Locked</string>
+
+    <!-- Habits Specific -->
+    <string name="habit_title">Habits</string>
+    <string name="no_habits_yet">No habits yet</string>
+    <string name="add_habit_action">Add Habit</string>
+    <string name="edit_habit_action">Edit Habit</string>
+    <string name="habit_name_label">Habit Name</string>
+    <string name="day_streak_label">day streak</string>
+
+    <!-- Tasks Specific -->
+    <string name="priority_label">Priority</string>
+    <string name="priority_low">Low</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_high">High</string>
+    <string name="priority_urgent">Urgent</string>
+    <string name="example_time">e.g., 14:30</string>
+
+    <!-- Projects Specific -->
+    <string name="icon_label">Icon</string>
+
+    <!-- Common -->
+    <string name="just_now">Just now</string>
+    <string name="minutes_ago">m ago</string>
+    <string name="hours_ago">h ago</string>
+    <string name="days_ago">d ago</string>
+
+    <!-- Backgrounds Settings -->
+    <string name="choose_app_bg">App Background</string>
+    <string name="bg_setting_desc">Choose a decorative background</string>
+    <string name="bg_none">None</string>
+    <string name="bg_stars">Stars</string>
+    <string name="bg_dots">Dots</string>
+    <string name="bg_waves">Waves</string>
+    <string name="bg_hex">Hexagon</string>
+    <string name="bg_cross">Cross</string>
+</resources>

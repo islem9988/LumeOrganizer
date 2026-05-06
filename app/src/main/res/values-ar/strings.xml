@@ -1,0 +1,293 @@
+<resources>
+    <!-- App -->
+    <string name="app_name">Sirius</string>
+    <string name="app_title">Sirius</string>
+
+    <!-- Bottom Nav -->
+    <string name="home">الرئيسية</string>
+    <string name="tasks">المهام</string>
+    <string name="projects">المشاريع</string>
+    <string name="ideas">الأفكار</string>
+    <string name="calendar">التقويم</string>
+    <string name="analytics">إحصائيات</string>
+    <string name="stats">إحصائيات</string>
+    <string name="habits">العادات</string>
+    <string name="settings">الإعدادات</string>
+
+    <!-- Home -->
+    <string name="greeting_morning">صباح الخير</string>
+    <string name="greeting_afternoon">مساء الخير</string>
+    <string name="greeting_evening">مساء النور</string>
+    <string name="greeting_night">تصبح على خير</string>
+    <string name="home_tagline">لننجز الأشياء!</string>
+    <string name="quick_habits">العادات</string>
+    <string name="quick_notes">الملاحظات</string>
+    <string name="quick_focus">التركيز</string>
+    <string name="overdue">متأخرة</string>
+    <string name="today">اليوم</string>
+    <string name="upcoming">القادمة</string>
+    <string name="stat_done">مكتملة</string>
+    <string name="stat_pending">قيد الانتظار</string>
+    <string name="stat_score">النقاط</string>
+
+    <!-- Tasks -->
+    <string name="add_task">إضافة مهمة</string>
+    <string name="edit_task">تعديل المهمة</string>
+    <string name="task_title">عنوان المهمة</string>
+    <string name="task_description">الوصف</string>
+    <string name="due_date">تاريخ الاستحقاق</string>
+    <string name="priority">الأولوية</string>
+    <string name="no_tasks">لا توجد مهام بعد</string>
+    <string name="all">الكل</string>
+
+    <!-- Projects -->
+    <string name="add_project">إضافة مشروع</string>
+    <string name="edit_project">تعديل المشروع</string>
+    <string name="no_projects">لا توجد مشاريع بعد</string>
+    <string name="project_name">الاسم</string>
+
+    <!-- Ideas -->
+    <string name="add_idea">إضافة فكرة</string>
+    <string name="edit_idea">تعديل الفكرة</string>
+    <string name="no_ideas">لا توجد أفكار بعد</string>
+    <string name="idea_title">عنوان الفكرة</string>
+    <string name="favorite">مفضلة</string>
+
+    <!-- Habits -->
+    <string name="add_habit">إضافة عادة</string>
+    <string name="edit_habit">تعديل العادة</string>
+    <string name="no_habits">لا توجد عادات بعد</string>
+    <string name="habit_tagline">ابدأ ببناء عادات جيدة!</string>
+    <string name="habit_name">اسم العادة</string>
+    <string name="day_streak">أيام متتالية</string>
+
+    <!-- Analytics -->
+    <string name="productivity_score">معدل الإنتاجية</string>
+    <string name="score">النقاط</string>
+    <string name="total">الإجمالي</string>
+    <string name="completed">مكتملة</string>
+    <string name="priority_distribution">توزيع الأولويات</string>
+    <string name="status_distribution">توزيع الحالات</string>
+    <string name="urgent">عاجل</string>
+    <string name="high">عالية</string>
+    <string name="medium">متوسطة</string>
+    <string name="low">منخفضة</string>
+    <string name="not_started">لم تبدأ</string>
+    <string name="in_progress">قيد التنفيذ</string>
+    <string name="archived">مؤرشفة</string>
+
+    <!-- Settings -->
+    <string name="appearance">المظهر</string>
+    <string name="theme_mode">وضع السمة</string>
+    <string name="notifications">الإشعارات</string>
+    <string name="enable_notifications">تفعيل الإشعارات</string>
+    <string name="task_reminder">تذكير المهام</string>
+    <string name="reminder_time">وقت التذكير</string>
+    <string name="min_before">دقيقة قبل</string>
+    <string name="general">عام</string>
+    <string name="language">اللغة</string>
+    <string name="features">الميزات</string>
+    <string name="focus_mode">وضع التركيز</string>
+    <string name="pomodoro_timer">مؤقت بومودورو</string>
+    <string name="achievements">الإنجازات</string>
+    <string name="view_badges">عرض الشارات</string>
+    <string name="categories">التصنيفات</string>
+    <string name="manage_categories">إدارة التصنيفات</string>
+    <string name="data">البيانات</string>
+    <string name="export_json">تصدير JSON</string>
+    <string name="backup_data">نسخ بياناتك احتياطياً</string>
+    <string name="import_json">استيراد JSON</string>
+    <string name="restore_data">استعادة البيانات</string>
+    <string name="about">حول</string>
+    <string name="version">الإصدار</string>
+    <string name="made_by">صنع بواسطة</string>
+    <string name="contact_us">تواصل معنا</string>
+    <string name="choose_theme">اختر السمة</string>
+    <string name="theme_system">النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="theme_girl">وردي (فتاة)</string>
+    <string name="theme_boy">أزرق (ولد)</string>
+    <string name="lang_system">إعدادات النظام</string>
+    <string name="lang_english">الإنجليزية</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="lang_french">الفرنسية</string>
+
+    <!-- Pomodoro -->
+    <string name="focus_mode_title">وضع التركيز</string>
+    <string name="sessions">الجلسات</string>
+    <string name="focus_time">وقت التركيز</string>
+
+    <!-- Calendar -->
+    <string name="tasks_for">مهام</string>
+    <string name="no_tasks_for_date">لا توجد مهام في هذا التاريخ</string>
+    <string name="day_sun">أحد</string>
+    <string name="day_mon">إثنين</string>
+    <string name="day_tue">ثلاثاء</string>
+    <string name="day_wed">أربعاء</string>
+    <string name="day_thu">خميس</string>
+    <string name="day_fri">جمعة</string>
+    <string name="day_sat">سبت</string>
+
+    <!-- Categories -->
+    <string name="add_category">إضافة تصنيف</string>
+    <string name="edit_category">تعديل التصنيف</string>
+    <string name="category_name">اسم التصنيف</string>
+    <string name="color">اللون</string>
+    <string name="task_count">مهمة</string>
+    <string name="tasks_count">مهام</string>
+    <string name="no_categories_yet">لا توجد تصنيفات بعد</string>
+
+    <!-- Notes -->
+    <string name="notes_chat">الملاحظات</string>
+    <string name="notes_empty">ستظهر ملاحظاتك هنا</string>
+    <string name="type_note">اكتب ملاحظة...</string>
+    <string name="attach_image">إرفاق صورة</string>
+    <string name="set_pin">تعيين رمز PIN</string>
+    <string name="enter_pin">أدخل الرمز</string>
+    <string name="confirm_pin">تأكيد الرمز</string>
+    <string name="pin_set_success">تم تعيين الرمز بنجاح</string>
+    <string name="pin_removed">تم إزالة الرمز</string>
+    <string name="pin_wrong">رمز غير صحيح</string>
+    <string name="pin_mismatch">الرموز غير متطابقة</string>
+    <string name="remove_pin">إزالة الرمز</string>
+    <string name="notes_locked">الملاحظات مقفلة</string>
+    <string name="unlock_notes">اضغط لفتح القفل</string>
+
+    <!-- Search -->
+    <string name="search_hint">ابحث في المهام والمشاريع والأفكار...</string>
+    <string name="type_to_search">اكتب للبحث...</string>
+    <string name="no_results">لا توجد نتائج</string>
+
+    <!-- Achievements -->
+    <string name="achievements_title">الإنجازات</string>
+    <string name="unlocked">مفتوحة</string>
+    <string name="locked">مقفلة</string>
+
+    <!-- Common -->
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="delete">حذف</string>
+    <string name="edit">تعديل</string>
+    <string name="back">رجوع</string>
+    <string name="confirm">تأكيد</string>
+    <string name="name">الاسم</string>
+    <string name="description">الوصف</string>
+    <string name="status">الحالة</string>
+    <string name="category">التصنيف</string>
+    <string name="options">خيارات</string>
+    <string name="delete_confirmation">هل أنت متأكد من الحذف؟</string>
+    <string name="data_exported">تم تصدير البيانات بنجاح</string>
+    <string name="data_imported">تم استيراد البيانات بنجاح</string>
+    <string name="export_failed">فشل التصدير</string>
+    <string name="import_failed">فشل الاستيراد</string>
+    <string name="send_email">إرسال بريد</string>
+
+    <!-- Calendar Navigation -->
+    <string name="previous">السابق</string>
+    <string name="next">التالي</string>
+
+    <!-- Appointments -->
+    <string name="appointments">المواعيد</string>
+    <string name="add_appointment">إضافة موعد</string>
+    <string name="edit_appointment">تعديل الموعد</string>
+    <string name="appointment_title">العنوان</string>
+    <string name="appointment_date">التاريخ</string>
+    <string name="appointment_time">الوقت</string>
+    <string name="appointment_location">المكان</string>
+    <string name="appointment_with">مع</string>
+    <string name="appointment_notes">ملاحظات</string>
+    <string name="no_appointments">لا توجد مواعيد بعد</string>
+
+    <!-- Nature Sounds -->
+    <string name="nature_sounds">أصوات الطبيعة</string>
+    <string name="sound_rain">مطر</string>
+    <string name="sound_ocean">أمواج البحر</string>
+    <string name="sound_forest">غابة</string>
+    <string name="sound_birds">طيور</string>
+    <string name="sound_thunder">رعد</string>
+    <string name="sound_wind">رياح</string>
+    <string name="sound_fire">نار</string>
+    <string name="sound_stream">نهر</string>
+    <string name="volume">الصوت</string>
+
+    <!-- Backgrounds -->
+    <string name="backgrounds">الخلفيات</string>
+    <string name="choose_background">اختر خلفية</string>
+    <string name="no_background">بدون</string>
+    <string name="bg_gradient">متدرج</string>
+    <string name="bg_solid">ثابت</string>
+    <string name="bg_pattern">نمط</string>
+
+    <!-- Task Time Filter -->
+    <string name="time_morning">صباحاً</string>
+    <string name="time_afternoon">ظهراً</string>
+    <string name="time_evening">مساءً</string>
+    <string name="time_night">ليلاً</string>
+    <string name="filter_by_time">تصفية حسب الوقت</string>
+    <string name="task_time">الوقت</string>
+    <string name="set_reminder">تعيين تذكير</string>
+
+    <!-- Permissions -->
+    <string name="permission_notification_title">تفعيل الإشعارات</string>
+    <string name="permission_notification_desc">اسمح بالإشعارات لتلقي تذكيرات المهام</string>
+    <string name="permission_alarm_title">السماح بالمنبهات</string>
+    <string name="permission_alarm_desc">يحتاج التطبيق إذن جدولة المنبهات لتذكيرات المهام</string>
+    <string name="grant_permission">سماح</string>
+
+    <!-- Pomodoro Specific -->
+    <string name="work">عمل</string>
+    <string name="short_break">استراحة قصيرة</string>
+    <string name="long_break">استراحة طويلة</string>
+    <string name="sessions_count">الجلسات</string>
+    <string name="focus_time_total">وقت التركيز</string>
+
+    <!-- Ideas Specific -->
+    <string name="new_ideas">أفكار جديدة</string>
+    <string name="other_ideas">أفكار أخرى</string>
+    <string name="idea_status">الحالة</string>
+    <string name="status_new">جديدة</string>
+    <string name="status_researching">بحث</string>
+    <string name="status_planning">تخطيط</string>
+    <string name="status_implemented">مُنفذة</string>
+    <string name="status_discarded">مُلغاة</string>
+
+    <!-- Achievements Specific -->
+    <string name="unlocked_count">مفتوحة</string>
+    <string name="locked_count">مقفلة</string>
+
+    <!-- Habits Specific -->
+    <string name="habit_title">العادات</string>
+    <string name="no_habits_yet">لا توجد عادات بعد</string>
+    <string name="add_habit_action">إضافة عادة</string>
+    <string name="edit_habit_action">تعديل العادة</string>
+    <string name="habit_name_label">اسم العادة</string>
+    <string name="day_streak_label">أيام متتالية</string>
+
+    <!-- Tasks Specific -->
+    <string name="priority_label">الأولوية</string>
+    <string name="priority_low">منخفضة</string>
+    <string name="priority_medium">متوسطة</string>
+    <string name="priority_high">عالية</string>
+    <string name="priority_urgent">عاجلة</string>
+    <string name="example_time">مثال: 14:30</string>
+
+    <!-- Projects Specific -->
+    <string name="icon_label">الأيقونة</string>
+
+    <!-- Common -->
+    <string name="just_now">الآن</string>
+    <string name="minutes_ago">د</string>
+    <string name="hours_ago">س</string>
+    <string name="days_ago">ي</string>
+
+    <!-- Backgrounds Settings -->
+    <string name="choose_app_bg">خلفية التطبيق</string>
+    <string name="bg_setting_desc">اختر خلفية زخرفية</string>
+    <string name="bg_none">بدون</string>
+    <string name="bg_stars">نجوم</string>
+    <string name="bg_dots">نقاط</string>
+    <string name="bg_waves">أمواج</string>
+    <string name="bg_hex">سداسي</string>
+    <string name="bg_cross">تقاطع</string>
+</resources>

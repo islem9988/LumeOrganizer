@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <!-- Background gradient - desert night sky -->
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" style="stop-color:#1a1f3a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0a0e1a;stop-opacity:1" />
+    </radialGradient>
+    
+    <!-- Star glow effect -->
+    <radialGradient id="starGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#f5c542;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#f5c542;stop-opacity:0" />
+    </radialGradient>
+    
+    <!-- Golden gradient for main star -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffd700;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#f5c542;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e6a800;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Inner glow for center -->
+    <radialGradient id="centerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#fff8e1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffd700;stop-opacity:1" />
+    </radialGradient>
+    
+    <!-- Filter for soft glow -->
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="15" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1024" height="1024" rx="200" fill="url(#bgGrad)" />
+  
+  <!-- Subtle desert sand pattern at bottom -->
+  <ellipse cx="512" cy="950" rx="400" ry="80" fill="#1a1520" opacity="0.5" />
+  
+  <!-- Small twinkling stars in background -->
+  <circle cx="180" cy="200" r="4" fill="#ffffff" opacity="0.6" />
+  <circle cx="850" cy="280" r="3" fill="#ffffff" opacity="0.5" />
+  <circle cx="250" cy="400" r="3" fill="#ffffff" opacity="0.4" />
+  <circle cx="780" cy="180" r="4" fill="#ffffff" opacity="0.5" />
+  <circle cx="150" cy="650" r="3" fill="#ffffff" opacity="0.4" />
+  <circle cx="880" cy="700" r="4" fill="#ffffff" opacity="0.5" />
+  <circle cx="300" cy="800" r="3" fill="#ffffff" opacity="0.3" />
+  <circle cx="720" cy="850" r="3" fill="#ffffff" opacity="0.4" />
+  <circle cx="450" cy="120" r="2" fill="#ffffff" opacity="0.5" />
+  <circle cx="600" cy="150" r="3" fill="#ffffff" opacity="0.4" />
+
+  <!-- Large glow behind main star -->
+  <circle cx="512" cy="512" r="280" fill="url(#starGlow)" />
+  
+  <!-- Secondary glow layer -->
+  <circle cx="512" cy="512" r="200" fill="url(#starGlow)" opacity="0.5" />
+
+  <!-- Main 8-pointed desert navigation star (large) -->
+  <g filter="url(#glow)">
+    <polygon points="512,120 550,420 850,380 580,500 850,620 550,580 512,880 474,580 174,620 444,500 174,380 474,420" 
+             fill="url(#goldGrad)" opacity="0.3" />
+  </g>
+
+  <!-- Medium 8-pointed star -->
+  <polygon points="512,220 535,420 735,395 565,500 735,605 535,580 512,780 489,580 289,605 459,500 289,395 489,420" 
+           fill="url(#goldGrad)" opacity="0.6" filter="url(#softGlow)" />
+
+  <!-- Main 8-pointed star (sharp) -->
+  <polygon points="512,280 530,430 680,410 560,500 680,590 530,570 512,720 494,570 344,590 464,500 344,410 494,430" 
+           fill="url(#goldGrad)" />
+
+  <!-- Inner star detail -->
+  <polygon points="512,350 522,440 610,430 540,500 610,570 522,560 512,650 502,560 414,570 484,500 414,430 502,440" 
+           fill="#fff8e1" opacity="0.8" />
+
+  <!-- Center circle - the heart of the star -->
+  <circle cx="512" cy="500" r="55" fill="url(#centerGlow)" filter="url(#softGlow)" />
+  <circle cx="512" cy="500" r="40" fill="#ffffff" />
+
+  <!-- Small decorative dots around star -->
+  <circle cx="512" cy="180" r="6" fill="#ffd700" opacity="0.8" />
+  <circle cx="512" cy="820" r="6" fill="#ffd700" opacity="0.8" />
+  <circle cx="180" cy="500" r="6" fill="#ffd700" opacity="0.8" />
+  <circle cx="844" cy="500" r="6" fill="#ffd700" opacity="0.8" />
+
+  <!-- Subtle ring around center -->
+  <circle cx="512" cy="500" r="80" fill="none" stroke="#ffd700" stroke-width="2" opacity="0.3" />
+  <circle cx="512" cy="500" r="100" fill="none" stroke="#ffd700" stroke-width="1" opacity="0.2" />
+</svg>
